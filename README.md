@@ -13,7 +13,7 @@ Companion to: Kim, Y., "Heat, lost local cover, and late fire-engine arrival in 
 
 ## What is recorded and what is drawn
 
-Mobilization, arrival, and departure times are recorded values. Positions between them follow a route computed on the road network. Return trips are not recorded and are given the outbound travel time. Dwelling calls are published to the nearest 50 m. Smoke and flame only mark fire calls. The open files omit pumps requested after the first dispatch and do not say whether a pump was staffed.
+Mobilization, arrival, and departure times are recorded values. Positions between them follow a route computed on the road network. Return trips are not recorded and are given the outbound travel time. Dwelling calls are published to the nearest 50 m. Smoke and flame only mark fire calls. The open files omit pumps requested after the first dispatch and some whole incidents, and do not say whether a pump was staffed.
 
 ## Data
 

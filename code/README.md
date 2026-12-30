@@ -8,7 +8,7 @@ Python 3.11+; pandas, pyarrow, numpy, lightgbm, scikit-learn, pyfixest, matplotl
 4. `python model2.py` (any late arrival, leads 1/3/6); `python model3.py y_oog_late` (decision target); `python base_cal.py` (calendar-only model)
 5. `python sim3.py y_oog_late`; `python sim4.py` (earlier replay specification); `python sim5.py` (main replay); `python sim6.py` (second-pump loss, field check); `python sim7.py` (location benchmark, trigger intervals); `python sim8.py` (Tables S2 and S3, leaner models)
 6. `python extra2.py; python extra3.py; python robust3.py; python era5_robust.py; python extra4.py; python extra5.py` (delay codes, subgroups, missing make-up pumps, ERA5, cell fixed effects, effects in seconds)
-7. `python impute.py 15` (also 5 and 30): imputation of pumps missing from the mobilisation file (Section 3.1)
+7. `python impute.py 15 NumPumpsAttending` and `python impute.py 15 PumpCount` (also with 5 and 30; uses `stations.csv`, supplied): imputation of pumps missing from the mobilisation file (Section 3.1)
 8. `python figs3.py`; `python export3.py` (browser data)
 
 The folder `replay4d/` holds the scripts that prepare the data of the 4D replay (run in the order st, roads, raster, dem, wxbake, blds, day, exact) and its page source.
