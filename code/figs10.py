@@ -18,9 +18,9 @@ def fr(sc,n):
 for n in('model','calendar','earlier','reactive'):
     a,b,c=fr('all',n); ax[0].plot(np.r_[0,a],np.r_[0,b],M[n]+'-',color=C[n],label=L[n],ms=4,lw=1.1)
     if n in('model','calendar'): ax[0].fill_between(np.r_[0,a],np.r_[0,c[:,0]],np.r_[0,c[:,1]],color=C[n],alpha=.15,lw=0)
-ax[0].set_xlabel('pumps on standby (mean over all hours)'); ax[0].set_ylabel('late arrivals from elsewhere\navoided, net (%)'); ax[0].legend(frameon=False,fontsize=7.5,loc='upper left'); ax[0].set_title('(a) main accounting',loc='left',fontsize=8.5); ax[0].set_xlim(0,7.2); ax[0].set_ylim(0,6.2)
+ax[0].set_xlabel('pumps on standby (mean over all hours)'); ax[0].set_ylabel('late arrivals from elsewhere\navoided, net (%)'); ax[0].legend(frameon=False,fontsize=7.5,loc='upper left'); ax[0].set_title('(a) main accounting',loc='left',fontsize=8.5); ax[0].set_xlim(0,8.6); ax[0].set_ylim(0,6.2)
 for sc,ls,t in(('own','-','some or all own pumps committed'),('none','--','all own pumps committed')):
     for n in('model','reactive'):
         a,b,c=fr(sc,n); ax[1].plot(np.r_[0,a],np.r_[0,b],M[n]+ls,color=C[n],ms=4,lw=1.1,label=f'{L[n]}, {"some/all" if sc=="own" else "all"} committed')
-ax[1].set_xlabel('pumps on standby (mean over all hours)'); ax[1].set_ylabel('late arrivals from elsewhere\navoided, net (%)'); ax[1].legend(frameon=False,fontsize=7,loc='lower right'); ax[1].set_title('(b) credit only if own pumps were committed',loc='left',fontsize=8.5); ax[1].set_xlim(0,7.2); ax[1].set_ylim(0,3.4)
+ax[1].set_xlabel('pumps on standby (mean over all hours)'); ax[1].set_ylabel('late arrivals from elsewhere\navoided, net (%)'); ax[1].legend(frameon=False,fontsize=7,loc='lower right'); ax[1].set_title('(b) credit only if own pumps were committed',loc='left',fontsize=8.5); ax[1].set_xlim(0,8.6); ax[1].set_ylim(0,3.4)
 plt.tight_layout(); plt.savefig('fig3/fig4.png',dpi=1000); plt.close()
