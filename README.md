@@ -6,8 +6,8 @@ Three real days of London Fire Brigade records, replayed to the second on real r
 
 - Follow a recorded pump from its station to the call.
 - See which station grounds had no pump left at any minute.
-- Switch to the model's risk for the next hour and move idle pumps under three rules. The result is recomputed in the browser with the procedure used in the paper.
-- `replay/` covers all 11,688 test hours. `code/` (also `code.zip`) holds the code for the analysis and the replay.
+- Switch to the value of a move, updated every 15 min, and see the pumps that three rules would move on the two test days, at four budgets.
+- `code/` (also `code.zip`) holds the code for the analysis and the replay.
 
 Companion to: Kim, Y., "Heat, lost local cover, and late fire-engine arrival in London, 2021–2026: open-data evidence and a coming-hour warning for standby moves."
 
