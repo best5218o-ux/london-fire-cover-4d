@@ -1,0 +1,12 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><title>London fire cover in 4D</title>
+<meta name="description" content="Every recorded fire-engine movement of three real London days, replayed on real roads, buildings and weather.">
+<link rel="stylesheet" href="app.css"><script type="importmap">{"imports":{"three":"./lib/three.module.min.js","three/addons/":"./lib/jsm/"}}</script></head><body>
+<div id="view"><canvas id="c"></canvas><div id="labs"></div></div>
+<header><h1 id="ti"></h1><div id="days" role="tablist"></div><button id="lang" class="b"></button></header>
+<aside id="st"><div id="clk"></div><div id="wx"></div><dl id="nums"></dl><div id="floorKey"></div></aside>
+<aside id="ai"><h2 id="aiT"></h2><p id="aiP"></p><div class="seg" id="rule"></div><label id="kL" for="k"></label><input id="k" type="range" min="0" max="8" value="3"><div id="res"></div><p id="aiN" class="n"></p></aside>
+<div id="card" hidden></div>
+<footer><div id="moments"></div><div id="bar"><button id="play" class="b p"></button><div class="seg" id="sp"></div><div class="seg" id="ov"></div><button id="map" class="b"></button><button id="info" class="b"></button><small id="cr">© OpenStreetMap contributors, Overture Maps · Copernicus Sentinel-2 · Esri, Maxar, Earthstar Geographics</small></div><canvas id="tl"></canvas></footer>
+<dialog id="dlg"><div id="dt"></div><form method="dialog"><button class="b" id="dc"></button></form></dialog>
+<div id="load"><p id="lt">London fire cover in 4D</p><i><b id="lb"></b></i></div>
+<script type="module" src="app.js"></script></body></html>
